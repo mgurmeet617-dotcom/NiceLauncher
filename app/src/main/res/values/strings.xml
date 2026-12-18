@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Vayu Launcher</string>
+    <string name="cd_search_apps">Search installed apps or Play Store</string>
+    <string name="cd_open_drawer">Open app drawer</string>
+    <string name="cd_open_settings">Open launcher settings</string>
+    <string name="cd_open_wallpapers">Open wallpaper studio</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_toggle_flashlight">Toggle flashlight</string>
+    <string name="cd_open_wifi">Open Wi-Fi settings</string>
+    <string name="cd_open_bluetooth">Open Bluetooth settings</string>
+    <string name="cd_open_sound">Open sound settings</string>
+    <string name="cd_play_store">Open Play Store</string>
+    <string name="cd_folder_icon">App folder</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_battery_status">Battery level</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Vayu Launcher",
+  "description": "Fast, customizable Android home screen launcher with categorized app drawer, custom folders, curated & gallery wallpapers, quick controls, and Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
